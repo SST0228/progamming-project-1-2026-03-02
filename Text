@@ -1,0 +1,29 @@
+lebwohl-lasher-accelerated/
+├── .gitignore                    # 忽略文件列表
+├── README.md                     # 项目说明和运行指南
+├── requirements.txt              # Python依赖
+├── setup.py                      # Cython构建脚本
+├── report.pdf                    # 最终报告（提交到Blackboard）
+│
+├── src/                          # 源代码目录
+│   ├── __init__.py
+│   ├── LebwohlLasher.py          # 原始基准代码（Baseline）
+│   ├── LebwohlLasher_numba.py    # Numba加速版本
+│   ├── LebwohlLasher_cython.pyx  # Cython版本（.pyx文件）
+│   ├── LebwohlLasher_mpi.py      # MPI并行版本
+│   └── LebwohlLasher_numpy.py    # NumPy向量化版本
+│
+├── tests/                        # 测试目录
+│   ├── __init__.py
+│   ├── test_energy.py            # 能量计算测试
+│   ├── test_order.py             # 序参量测试
+│   └── test_mc_step.py           # MC步骤测试
+│
+├── benchmarks/                   # 性能测试脚本
+│   ├── benchmark.py              # 性能对比脚本
+│   └── scaling_analysis.py       # 扩展性分析（MPI/线程）
+│
+├── results/                      # 结果输出（gitignored）
+└── docs/                         # 额外文档
+    ├── cython_build.md           # Cython构建说明
+    └── mpi_setup.md              # MPI环境配置
